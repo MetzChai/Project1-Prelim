@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #fdfcf9;
+  color: #2c2c2c;
+}
+
+.app-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px; 
+  padding: 30px;
+  justify-items: center;
+}
